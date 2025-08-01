@@ -1,0 +1,85 @@
+[
+  {
+    "id": 1,
+    "name": "Ava Thompson",
+    "email": "ava.thompson92@example.com",
+    "password": "S3cureP@ssw0rd!",
+    "address": "1025 Elm Street, San Diego, CA 92103"
+  },
+  {
+    "id": 2,
+    "name": "Liam Patel",
+    "email": "liam.patel83@example.com",
+    "password": "L!amP@tel_2024",
+    "address": "474 Market Street, San Francisco, CA 94111"
+  },
+  {
+    "id": 3,
+    "name": "Sophia Nguyen",
+    "email": "sophia.nguyen55@example.com",
+    "password": "Soph!aN_#998",
+    "address": "88 King Street, Seattle, WA 98101"
+  },
+  {
+    "id": 4,
+    "name": "Ethan Robinson",
+    "email": "ethan.robinson21@example.com",
+    "password": "EthanR_12345",
+    "address": "201 Broadway Ave, New York, NY 10007"
+  },
+  {
+    "id": 5,
+    "name": "Isabella Garcia",
+    "email": "isabella.garcia88@example.com",
+    "password": "IsaBell@888",
+    "address": "775 Sunset Blvd, Los Angeles, CA 90028"
+  },
+  {
+    "id": 6,
+    "name": "Bishal",
+    "email": "hellof@gmdl.dd",
+    "password": "gssfsd@secre",
+    "address": "gfgffgfdg"
+  },
+  {
+    "id": 7,
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "password": "securePassword123",
+    "address": "123 Main Street, Anytown, USA"
+  },
+  {
+    "id": 8,
+    "name": "Hamza Ahmed",
+    "email": "hamza.ahmed74@example.com",
+    "password": "H@mz@_2024!",
+    "address": "892 Oak Avenue, Chicago, IL 60601"
+  },
+  {
+    "id": 9,
+    "name": "Jessica Ramirez",
+    "email": "jessica.ramirez82@gmail.com",
+    "address": "1842 Willow Creek Dr, Austin, TX 78758",
+    "phone": "(512) 555-3472"
+  },
+  {
+    "id": 10,
+    "name": "Bishal",
+    "email": "khatri@gmai.don",
+    "password": "Hafdfd",
+    "address": "sfdfsdfsd"
+  },
+  {
+    "id": 11,
+    "firstName": "Eleanor",
+    "lastName": "Vance",
+    "email": "eleanor.vance78@example.com",
+    "address": {
+      "street": "456 Oak Avenue",
+      "city": "Springfield",
+      "state": "IL",
+      "zipCode": "62704"
+    },
+    "phoneNumber": "217-555-9876"
+  }
+]
